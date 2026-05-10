@@ -1,0 +1,1371 @@
+Project:
+Sanctuary Cap Cana
+
+Tech Stack:
+HTML + CSS only
+
+Rules:
+
+- beginner friendly
+- maintainable code
+- no comments unless explicitly requested
+- preserve existing naming conventions
+- avoid unnecessary refactoring
+- no JavaScript
+- no inline styles
+
+Folder Structure:
+project-root/
+│
+├── index.html
+├── style.css
+│
+└── images/
+
+Current index.html:
+
+```html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sanctuary Cap Cana</title>
+
+    <meta
+      name="description"
+      content="Explore Sanctuary Cap Cana, an exclusive adults-only, all-inclusive luxury resort. Discover premium suites, world-class amenities, activities, and dining options."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <header class="main-header">
+      <div class="header-container">
+        <div class="header-left-section">
+          <button class="menu-toggle" aria-label="Toggle Menu">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 30 24"
+              class="icon icon--lg"
+              aria-hidden="true"
+              focusable="false"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="5" cy="12" r="3" />
+              <circle cx="15" cy="12" r="3" />
+              <circle cx="25" cy="12" r="3" />
+            </svg>
+          </button>
+
+          <nav class="primary-nav">
+            <ul class="nav-list">
+              <li>
+                <a href="#" class="nav-link">
+                  Destinations
+
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    class="icon icon-arrow"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path
+                      d="M7 10L12 15L17 10"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      fill="none"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li><a href="#" class="nav-link">Groups & Weddings</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="header-logo">
+          <a href="/">
+            <img
+              src="images/aibr-logo.png"
+              alt="All Inclusive Beach Resorts Logo"
+              class="logo-img"
+            />
+          </a>
+        </div>
+
+        <div class="header-right-section">
+          <div class="contact-item">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              class="icon icon-phone"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path
+                fill="currentColor"
+                d="M22 16.92V19.92C22 20.47 21.55 20.92 21 20.92C11.61 20.92 4 13.31 4 3.92C4 3.37 4.45 2.92 5 2.92H8C8.55 2.92 9 3.37 9 3.92C9 5.31 9.22 6.66 9.64 7.92C9.75 8.27 9.67 8.66 9.4 8.92L7.62 10.71C8.88 12.92 10.69 14.73 12.9 15.98L14.68 14.2C14.94 13.93 15.33 13.85 15.68 13.96C16.94 14.38 18.29 14.6 19.68 14.6C20.23 14.6 20.68 15.05 20.68 15.6V16.92H22Z"
+              />
+            </svg>
+
+            <a href="tel:+18889999999" class="phone-link">
+              +1 (888) 999-9999
+            </a>
+          </div>
+
+          <div class="utility-divider"></div>
+
+          <button class="search-toggle" aria-label="Open Search">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              class="icon icon-search"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <circle
+                cx="11"
+                cy="11"
+                r="8"
+                stroke="currentColor"
+                stroke-width="2"
+                fill="none"
+              />
+              <path
+                d="M21 21L16.65 16.65"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <div class="header-right-section-mobile">
+          <button class="search-toggle" aria-label="Open Search">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              class="icon icon-search"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <circle
+                cx="11"
+                cy="11"
+                r="8"
+                stroke="currentColor"
+                stroke-width="2"
+                fill="none"
+              />
+              <path
+                d="M21 21L16.65 16.65"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+
+          <div class="utility-divider"></div>
+
+          <button class="menu-toggle" aria-label="Toggle Menu">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 30 24"
+              class="icon icon--lg"
+              aria-hidden="true"
+              focusable="false"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="5" cy="12" r="3" />
+              <circle cx="15" cy="12" r="3" />
+              <circle cx="25" cy="12" r="3" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="resort-page">
+      <div class="page-container">
+        <!-- Breadcrumbs -->
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="#">Dominican Republic</a></li>
+            <li><a href="#">La Altagracia Province</a></li>
+            <li><a href="#">Bayahibe</a></li>
+            <li><a href="#">Bayahibe Hotels</a></li>
+            <li><span aria-current="page">Sanctuary Cap Cana</span></li>
+          </ol>
+        </nav>
+
+        <!-- Header Content -->
+        <section class="resort-header">
+          <h1 class="resort-title">
+            Sanctuary Cap Cana - A Luxury Collection Adult All-Inclusive Resort
+          </h1>
+
+          <div class="resort-meta" aria-label="Property highlights">
+            <!-- Rating -->
+            <div class="meta-item">
+              <div class="rating" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="icon icon--filled">
+                  <path
+                    d="M12 17.3l6.18 3.7-1.64-7.03L21 9.24l-7.19-.61L12 2 10.19 8.63 3 9.24l4.46 4.73L5.82 21z"
+                  />
+                </svg>
+
+                <svg viewBox="0 0 24 24" class="icon icon--filled">
+                  <path
+                    d="M12 17.3l6.18 3.7-1.64-7.03L21 9.24l-7.19-.61L12 2 10.19 8.63 3 9.24l4.46 4.73L5.82 21z"
+                  />
+                </svg>
+
+                <svg viewBox="0 0 24 24" class="icon icon--filled">
+                  <path
+                    d="M12 17.3l6.18 3.7-1.64-7.03L21 9.24l-7.19-.61L12 2 10.19 8.63 3 9.24l4.46 4.73L5.82 21z"
+                  />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Reviews -->
+            <div class="meta-item">
+              <span class="review-badge" aria-hidden="true"> </span>
+
+              <span> <strong>9.0</strong> (3 Reviews) </span>
+            </div>
+
+            <!-- Bedrooms -->
+            <div class="meta-item">
+              <span class="icon icon--filled">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path
+                    d="M7.493 18.5c-.425 0-.82-.236-.975-.632A7.48 7.48 0 0 1 6 15.125c0-1.75.599-3.358 1.602-4.634.151-.192.373-.309.6-.397.473-.183.89-.514 1.212-.924a9.042 9.042 0 0 1 2.861-2.4c.723-.384 1.35-.956 1.653-1.715a4.498 4.498 0 0 0 .322-1.672V2.75A.75.75 0 0 1 15 2a2.25 2.25 0 0 1 2.25 2.25c0 1.152-.26 2.243-.723 3.218-.266.558.107 1.282.725 1.282h3.126c1.026 0 1.945.694 2.054 1.715.045.422.068.85.068 1.285a11.95 11.95 0 0 1-2.649 7.521c-.388.482-.987.729-1.605.729H14.23c-.483 0-.964-.078-1.423-.23l-3.114-1.04a4.501 4.501 0 0 0-1.423-.23h-.777ZM2.331 10.727a11.969 11.969 0 0 0-.831 4.398 12 12 0 0 0 .52 3.507C2.28 19.482 3.105 20 3.994 20H4.9c.445 0 .72-.498.523-.898a8.963 8.963 0 0 1-.924-3.977c0-1.708.476-3.305 1.302-4.666.245-.403-.028-.959-.5-.959H4.25c-.832 0-1.612.453-1.918 1.227Z"
+                  />
+                </svg>
+              </span>
+
+              <span>8 Bedrooms</span>
+            </div>
+
+            <!-- Bathrooms -->
+            <div class="meta-item">
+              <span class="icon icon--filled" aria-hidden="true">
+                <svg viewBox="0 0 24 24" stroke="currentColor">
+                  <path d="M7 10V5a2 2 0 0 1 4 0v5" />
+                  <path d="M5 10h14v4a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5v-4z" />
+                </svg>
+              </span>
+
+              <span>8 Bathrooms</span>
+            </div>
+
+            <!-- Guests -->
+
+            <div class="meta-item">
+              <span class="icon icon--filled" aria-hidden="true">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z"
+                  />
+                </svg>
+              </span>
+
+              <span class="text">14 Guests</span>
+            </div>
+          </div>
+        </section>
+
+        <div class="main-layout">
+          <div class="content-column">
+            <section class="gallery">
+              <div class="gallery-grid">
+                <div class="gallery-main">
+                  <img
+                    src="images/sanctuary-cap-cana/1.jpg"
+                    alt="Sanctuary Cap Cana Main View"
+                  />
+                </div>
+                <div class="gallery-side">
+                  <img
+                    src="images/sanctuary-cap-cana/2.jpg"
+                    alt="Resort detail 1"
+                  />
+
+                  <img
+                    src="images/sanctuary-cap-cana/3.jpg"
+                    alt="Resort detail 2"
+                  />
+
+                  <img
+                    src="images/sanctuary-cap-cana/4.jpg"
+                    alt="Resort detail 3"
+                  />
+
+                  <img
+                    src="images/sanctuary-cap-cana/5.jpg"
+                    alt="Resort detail 4"
+                  />
+                </div>
+                <button class="view-all-btn">View all images (180)</button>
+              </div>
+            </section>
+
+            <nav class="anchor-nav">
+              <a href="#about" class="active">About</a>
+              <a href="#">Resort Highlights</a>
+              <a href="#">All-Inclusive Amenities</a>
+              <a href="#">Activities</a>
+              <a href="#">Reviews</a>
+              <a href="#">Policies</a>
+              <a href="#">FAQs</a>
+              <a href="#">Location</a>
+            </nav>
+
+            <section id="about" class="about-container">
+              <h2 class="about-header">About</h2>
+              <div class="about-grid">
+                <div class="about-text-container">
+                  <div class="about-text">
+                    <p>
+                      Rediscover Sanctuary Cap Cana, the Dominican Republic's
+                      most exclusive adults-only all-inclusive resort.
+                    </p>
+
+                    <p>
+                      You'll be delighted by the resorts $45 million
+                      modernization as you explore spectacular suites, artfully
+                      crafted lobbies, updated restaurants and bars...
+                    </p>
+                  </div>
+
+                  <button class="show-more">Show more</button>
+                </div>
+
+                <div class="amenities-section">
+                  <h3 class="amenities-header">Room-Specific Amenities</h3>
+
+                  <ul class="amenities-grid">
+                    <li class="amenities-component">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="icon"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-bath-icon lucide-bath"
+                      >
+                        <path d="M10 4 8 6" />
+                        <path d="M17 19v2" />
+                        <path d="M2 12h20" />
+                        <path d="M7 19v2" />
+                        <path
+                          d="M9 5 7.621 3.621A2.121 2.121 0 0 0 4 5v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"
+                        />
+                      </svg>
+                      <span>Soaking Tubs</span>
+                    </li>
+
+                    <li class="amenities-component">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="icon"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-martini-icon lucide-martini"
+                      >
+                        <path d="M8 22h8" />
+                        <path d="M12 11v11" />
+                        <path d="m19 3-7 8-7-8Z" />
+                      </svg>
+                      <span>In-room bar with premium liquors</span>
+                    </li>
+
+                    <li class="amenities-component">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="icon"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-waves-ladder-icon lucide-waves-ladder"
+                      >
+                        <path d="M19 5a2 2 0 0 0-2 2v11" />
+                        <path
+                          d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"
+                        />
+                        <path d="M7 13h10" />
+                        <path d="M7 9h10" />
+                        <path d="M9 5a2 2 0 0 0-2 2v11" />
+                      </svg>
+
+                      <span>Swim-up pool</span>
+                    </li>
+
+                    <li class="amenities-component">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="icon"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-coffee-icon lucide-coffee"
+                      >
+                        <path d="M10 2v2" />
+                        <path d="M14 2v2" />
+                        <path
+                          d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"
+                        />
+                        <path d="M6 2v2" />
+                      </svg>
+                      <span>Coffee lounge</span>
+                    </li>
+
+                    <li class="amenities-component">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="icon"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-utensils-icon lucide-utensils"
+                      >
+                        <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
+                        <path d="M7 2v20" />
+                        <path
+                          d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"
+                        />
+                      </svg>
+                      <span>In-room dining</span>
+                    </li>
+
+                    <li class="amenities-component">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="icon"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-flower-icon lucide-flower"
+                      >
+                        <circle cx="12" cy="12" r="3" />
+                        <path
+                          d="M12 16.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 1 1 12 7.5a4.5 4.5 0 1 1 4.5 4.5 4.5 4.5 0 1 1-4.5 4.5"
+                        />
+                        <path d="M12 7.5V9" />
+                        <path d="M7.5 12H9" />
+                        <path d="M16.5 12H15" />
+                        <path d="M12 16.5V15" />
+                        <path d="m8 8 1.88 1.88" />
+                        <path d="M14.12 9.88 16 8" />
+                        <path d="m8 16 1.88-1.88" />
+                        <path d="M14.12 14.12 16 16" />
+                      </svg>
+                      <span>In-Room Spa Services</span>
+                    </li>
+
+                    <li class="amenities-component">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="icon"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-concierge-bell-icon lucide-concierge-bell"
+                      >
+                        <path
+                          d="M3 20a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1Z"
+                        />
+                        <path d="M20 16a8 8 0 1 0-16 0" />
+                        <path d="M12 4v4" />
+                        <path d="M10 4h4" />
+                      </svg>
+
+                      <span>Butler Service</span>
+                    </li>
+
+                    <li class="amenities-component">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="icon"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-dumbbell-icon lucide-dumbbell"
+                      >
+                        <path
+                          d="M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z"
+                        />
+                        <path d="m2.5 21.5 1.4-1.4" />
+                        <path d="m20.1 3.9 1.4-1.4" />
+                        <path
+                          d="M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z"
+                        />
+                        <path d="m9.6 14.4 4.8-4.8" />
+                      </svg>
+                      <span>Personal Fitness Equipment</span>
+                    </li>
+
+                    <li class="amenities-component">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="icon"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-car-taxi-front-icon lucide-car-taxi-front"
+                      >
+                        <path d="M10 2h4" />
+                        <path
+                          d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8"
+                        />
+                        <path d="M7 14h.01" />
+                        <path d="M17 14h.01" />
+                        <rect width="18" height="8" x="3" y="10" rx="2" />
+                        <path d="M5 18v2" />
+                        <path d="M19 18v2" />
+                      </svg>
+
+                      <span>Private BMW transfer</span>
+                    </li>
+                  </ul>
+
+                  <button class="show-more">Show more</button>
+                </div>
+              </div>
+
+              <div class="adults-banner">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                  fill="#000000"
+                  class="adults-icon"
+                  viewBox="0 0 50 50"
+                >
+                  <path
+                    d="M25 2C12.309295 2 2 12.309295 2 25C2 37.690705 12.309295 48 25 48C37.690705 48 48 37.690705 48 25C48 12.309295 37.690705 2 25 2 z M 25 4C36.609824 4 46 13.390176 46 25C46 36.609824 36.609824 46 25 46C13.390176 46 4 36.609824 4 25C4 13.390176 13.390176 4 25 4 z M 24.828125 17C21.234125 17 20.208984 19.567484 20.208984 21.021484C20.208984 22.989484 21.749594 24.014484 22.433594 24.271484C21.577594 24.613484 19.695312 25.555031 19.695312 28.207031C19.695312 30.431031 21.064937 32.998047 25.085938 32.998047C26.625937 32.998047 30.304688 32.228031 30.304688 28.207031C30.304688 25.469031 28.421469 24.528484 27.480469 24.271484C28.079469 24.015484 29.619141 22.989484 29.619141 21.021484C29.619141 20.251484 29.363125 17 24.828125 17 z M 15.5 17.25C15.072 19.648 13.399 20.113219 11 20.199219L11 21.740234L15 21.75L15 32.75L17 32.75L17 17.25L15.5 17.25 z M 24.914062 18.710938C27.224062 18.710938 27.566406 20.337422 27.566406 21.107422C27.566406 21.963422 27.139 23.673828 25 23.673828C22.348 23.673828 22.176734 21.535422 22.177734 21.107422C22.177734 20.764422 22.347062 18.710938 24.914062 18.710938 z M 36 21L36 24L33 24L33 26L36 26L36 29L38 29L38 26L41 26L41 24L38 24L38 21L36 21 z M 25 25.298828C27.567 25.298828 28.251953 27.610922 28.251953 28.294922C28.251953 29.748922 27.139 31.373047 25 31.373047C23.374 31.373047 21.662109 30.519922 21.662109 28.294922C21.662109 27.010922 22.519 25.298828 25 25.298828 z"
+                  />
+                </svg>
+
+                <div class="banner-content">
+                  <strong>An Adults-exclusive property</strong>
+
+                  <p>
+                    Sanctuary Cap Cana: An exclusive, all-inclusive haven
+                    designed for adults seeking unparalleled luxury and
+                    tranquility.
+                  </p>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <aside class="booking-sidebar">
+            <div class="booking-card">
+              <h3 class="booking-title">Check Villa Availability</h3>
+
+              <div class="date-selector">
+                <button class="date-field" type="button">
+                  <span class="date-value">Check-in</span>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    class="icon icon-arrow"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path
+                      d="M7 10L12 15L17 10"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      fill="none"
+                    />
+                  </svg>
+                </button>
+
+                <button class="date-field" type="button">
+                  <span class="date-value">Check-out</span>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    class="icon icon-arrow"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path
+                      d="M7 10L12 15L17 10"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      fill="none"
+                    />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="status-msg success">
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Dates selected are available
+              </div>
+
+              <div class="price-summary">
+                <div class="price-item">
+                  <span class="price-label">Price Per Night</span>
+                  <span class="price-value">USD $600</span>
+                </div>
+                <div class="price-item total">
+                  <span class="price-label">Total Price</span>
+                  <span class="price-value">USD $1,800</span>
+                </div>
+              </div>
+
+              <button class="cta-btn">Check Availability</button>
+
+              <div class="provider-info">
+                You will be redirected to <strong>Booking.com</strong>
+              </div>
+
+              <div class="phone-cta">
+                <span class="phone-label">Need help booking?</span>
+                <div class="phone-number">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    class="icon icon-phone"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path
+                      fill="currentColor"
+                      d="M22 16.92V19.92C22 20.47 21.55 20.92 21 20.92C11.61 20.92 4 13.31 4 3.92C4 3.37 4.45 2.92 5 2.92H8C8.55 2.92 9 3.37 9 3.92C9 5.31 9.22 6.66 9.64 7.92C9.75 8.27 9.67 8.66 9.4 8.92L7.62 10.71C8.88 12.92 10.69 14.73 12.9 15.98L14.68 14.2C14.94 13.93 15.33 13.85 15.68 13.96C16.94 14.38 18.29 14.6 19.68 14.6C20.23 14.6 20.68 15.05 20.68 15.6V16.92H22Z"
+                    />
+                  </svg>
+
+                  <a href="tel:+18889999999"> +1 (888) 999-9999 </a>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
+```
+
+Current style.css:
+
+```css
+/* #region base */
+/* #region variables */
+:root {
+  --color-primary: #1a3636;
+  --color-secondary: #ddfdff;
+  --color-text-dark: #2d3748;
+  --color-text-light: #f7fafc;
+  --color-bg-light: #fcfbfa;
+
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: "Montserrat", Arial, sans-serif;
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-xxl: 3rem;
+}
+/* #endregion */
+
+/* #region reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--color-bg-light);
+  color: var(--color-text-dark);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img,
+picture,
+video,
+svg {
+  max-width: 100%;
+  display: block;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a,
+button {
+  cursor: pointer;
+}
+
+a:hover,
+button:hover {
+  filter: brightness(0.8);
+}
+/* #endregion */
+
+/* #region icons */
+.icon {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  color: currentColor;
+}
+
+.icon--sm {
+  width: 12px;
+  height: 12px;
+}
+
+.icon--lg {
+  width: 28px;
+  height: 28px;
+}
+
+.icon--filled {
+  fill: currentColor;
+}
+
+.icon--primary {
+  color: var(--color-primary);
+}
+/* #endregion */
+
+/* #endregion */
+
+/* #region sections */
+/* #region main-header */
+.main-header {
+  background-color: var(--color-primary);
+  color: var(--color-text-light);
+  padding: var(--space-sm) var(--space-lg);
+}
+
+.header-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.header-left-section {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.nav-list {
+  display: flex;
+  gap: var(--space-lg);
+}
+
+.nav-link {
+  color: var(--color-text-light);
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.header-logo {
+  text-align: center;
+}
+
+.logo-img {
+  height: 40px;
+  width: auto;
+}
+
+.header-right-section {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+
+  justify-self: end;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.phone-link {
+  color: var(--color-text-light);
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+
+.utility-divider {
+  width: 1px;
+  height: 20px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.menu-toggle,
+.search-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: none;
+  border: none;
+  color: var(--color-text-light);
+  cursor: pointer;
+}
+
+.menu-toggle {
+  width: 40px;
+  height: 40px;
+
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+
+.header-right-section-mobile {
+  display: none;
+}
+
+@media (max-width: 1023px) {
+  .primary-nav {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .logo-img {
+    height: 30px;
+  }
+  .header-logo {
+    grid-column: 1;
+  }
+  .header-left-section,
+  .header-right-section {
+    display: none;
+  }
+  .header-right-section-mobile {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+  }
+  .header-container {
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+  }
+
+  .menu-toggle {
+    border: none;
+  }
+}
+/* #endregion */
+
+/* #region Resort Page Layout */
+.resort-page {
+  padding: var(--space-md) 0;
+  background-color: var(--color-secondary);
+}
+
+.page-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 var(--space-xxl);
+}
+
+/* #region Breadcrumbs */
+.breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.breadcrumbs li:not(:last-child)::after {
+  content: ">";
+  margin-left: var(--space-xs);
+  color: var(--color-text-dark);
+}
+
+.breadcrumbs li:last-child {
+  text-decoration: underline;
+}
+/* #endregion */
+
+/* #region Resort Header */
+.resort-header {
+  margin-top: var(--space-sm);
+}
+
+.resort-title {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  line-height: 1.2;
+  color: var(--color-text-dark);
+}
+
+.resort-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+
+  font-size: 0.75rem;
+  color: var(--color-text-dark);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+/* Rating */
+.rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 0px;
+
+  color: #f5b301;
+}
+
+/* Divider */
+.meta-item:not(:last-child)::after {
+  content: "|";
+  padding-left: var(--space-sm);
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.2);
+}
+/* #endregion */
+
+.main-layout {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: var(--space-xl);
+  margin-top: var(--space-md);
+}
+
+.content-column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+/* #region Gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--space-xs);
+  border-radius: 8px;
+  overflow: hidden;
+  height: 400px;
+  position: relative;
+}
+
+.gallery-main,
+.gallery-side {
+  height: 100%;
+}
+
+.gallery-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery-side {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: var(--space-xs);
+  height: 100%;
+}
+
+.gallery-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.view-all-btn {
+  position: absolute;
+  bottom: var(--space-md);
+  left: var(--space-md);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: var(--space-xs) var(--space-md);
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+@media (max-width: 1023px) {
+  .main-layout {
+    display: block;
+  }
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+  .gallery-side {
+    display: none;
+  }
+}
+/* #endregion */
+
+/* #region Bookmarks */
+.anchor-nav {
+  display: flex;
+  gap: var(--space-lg);
+  padding: var(--space-sm) 0;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.anchor-nav a {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}
+/* #endregion */
+
+/* #region About Section */
+.about-container {
+  background: var(--color-bg-light);
+  border: 2px solid rgba(0, 0, 0, 0.05);
+  border-radius: 16px;
+  padding: var(--space-xl);
+  font-size: 0.85rem;
+}
+
+.about-header {
+  font-size: 1.25rem;
+  font-weight: 700;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.05);
+  margin-bottom: 0.5rem;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: var(--space-lg);
+}
+
+.about-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.amenities-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-sm);
+}
+
+.amenities-header {
+  margin-bottom: var(--space-md);
+}
+
+.amenities-component {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.show-more {
+  margin-top: var(--space-sm);
+  background: none;
+  color: var(--color-text-dark);
+  border: none;
+  cursor: pointer;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.adults-banner {
+  display: flex;
+  gap: var(--space-md);
+  margin-top: var(--space-xl);
+  padding: var(--space-md);
+  background-color: #ffeae1;
+  border-radius: 12px;
+}
+
+.adults-icon {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+}
+
+@media (max-width: 1023px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .amenities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .adults-banner {
+    flex-direction: column;
+  }
+}
+/* #endregion */
+
+/* #region Booking Sidebar*/
+.booking-sidebar {
+  align-items: start;
+}
+
+.booking-card {
+  background: var(--color-bg-light);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(26, 54, 54, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 1rem;
+}
+
+.booking-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* #region Date Selection UI */
+.date-selector {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.date-field {
+  flex: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 2px solid rgba(0, 0, 0, 0.2);
+  padding: var(--space-sm);
+  border-radius: 4px;
+}
+
+.date-value {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-text-dark);
+}
+
+/* Status Message */
+.status-msg {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin: 0.5rem 1.5rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+}
+
+.status-msg.success {
+  color: #065f46;
+  background: #ecfdf5;
+}
+/* #endregion */
+
+/* #region Price Breakdown */
+.price-summary {
+  padding-top: 0.5rem;
+}
+
+.price-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.price-item.total {
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.price-label {
+  color: #0f1829;
+}
+/* #endregion */
+
+/* Button & Footer */
+.cta-btn {
+  width: 100%;
+  margin: 0.5rem 0 1rem;
+  padding: 0.5rem;
+  background-color: #ff7a00;
+  color: white;
+  border: none;
+  border-radius: 24px;
+  font-weight: 500;
+}
+
+.provider-info {
+  font-size: 0.75rem;
+  text-align: center;
+  color: #718096;
+}
+
+.phone-cta {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #edf2f7;
+  text-align: center;
+}
+
+.phone-label {
+  font-size: 0.75rem;
+  color: #718096;
+}
+
+.phone-number {
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-top: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+}
+
+@media (max-width: 1023px) {
+  .booking-sidebar {
+    display: none;
+  }
+}
+/* #endregion */
+
+@media (max-width: 1023px) {
+  .page-container {
+    padding: 0 var(--space-lg);
+  }
+}
+
+@media (max-width: 767px) {
+  .page-container {
+    padding: 0 var(--space-sm);
+  }
+}
+/* #endregion */
+/* #endregion */
+```
+
+Task:
+I have provided you the part of my project in different for desktop, tablet and mobile view. Now give me the code to implement it.
